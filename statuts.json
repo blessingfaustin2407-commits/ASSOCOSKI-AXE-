@@ -1,0 +1,217 @@
+{
+  "maj": "2026-12-19T21:00:00.000Z",
+  "lotissement": "MIKOBA GILBERT",
+  "textes": {
+    "line1": "ASSOCOSKI",
+    "line2": "AXE KAMANYOLA",
+    "line3": "",
+    "showStatus": true,
+    "whatsapp": ""
+  },
+  "parcelles": {
+    "A1": {
+      "statut": "dispo",
+      "prix": "9000"
+    },
+    "A2": {
+      "statut": "dispo",
+      "prix": "1200"
+    },
+    "A3": {
+      "statut": "dispo",
+      "prix": "9500"
+    },
+    "A4": {
+      "statut": "dispo",
+      "prix": "9600"
+    },
+    "A5": {
+      "statut": "dispo",
+      "prix": "18000"
+    },
+    "A6": {
+      "statut": "dispo",
+      "prix": "5200"
+    },
+    "A7": {
+      "statut": "dispo",
+      "prix": "5700"
+    },
+    "A8": {
+      "statut": "dispo",
+      "prix": "10900"
+    },
+    "A9": {
+      "statut": "dispo",
+      "prix": "12400"
+    },
+    "A10": {
+      "statut": "dispo",
+      "prix": "9200"
+    },
+    "A11": {
+      "statut": "dispo",
+      "prix": "10300"
+    },
+    "B12": {
+      "statut": "dispo",
+      "prix": "5600"
+    },
+    "B13": {
+      "statut": "dispo",
+      "prix": "5900"
+    },
+    "B14": {
+      "statut": "dispo",
+      "prix": "4600"
+    },
+    "B15": {
+      "statut": "dispo",
+      "prix": "3900"
+    },
+    "B16": {
+      "statut": "dispo",
+      "prix": "4600"
+    },
+    "B17": {
+      "statut": "dispo",
+      "prix": "4900"
+    },
+    "B18": {
+      "statut": "dispo",
+      "prix": "4800"
+    },
+    "B19": {
+      "statut": "dispo",
+      "prix": "3600"
+    },
+    "C17": {
+      "statut": "dispo",
+      "prix": "3200"
+    },
+    "C18": {
+      "statut": "dispo",
+      "prix": "4600"
+    },
+    "C19": {
+      "statut": "dispo",
+      "prix": "4500"
+    },
+    "C20": {
+      "statut": "dispo",
+      "prix": "4200"
+    },
+    "C21": {
+      "statut": "dispo",
+      "prix": "4000"
+    },
+    "C22": {
+      "statut": "dispo",
+      "prix": "4100"
+    },
+    "C23": {
+      "statut": "dispo",
+      "prix": "4300"
+    },
+    "C24": {
+      "statut": "dispo",
+      "prix": "6000"
+    },
+    "C25": {
+      "statut": "dispo",
+      "prix": "5200"
+    },
+    "C26": {
+      "statut": "dispo",
+      "prix": "5600"
+    },
+    "C27": {
+      "statut": "dispo",
+      "prix": "5800"
+    },
+    "C28": {
+      "statut": "dispo",
+      "prix": "6000"
+    },
+    "C29": {
+      "statut": "dispo",
+      "prix": "5900"
+    },
+    "C30": {
+      "statut": "dispo",
+      "prix": "6200"
+    },
+    "C31": {
+      "statut": "dispo",
+      "prix": "8700"
+    },
+    "C32": {
+      "statut": "dispo",
+      "prix": "5000"
+    },
+    "C33": {
+      "statut": "dispo",
+      "prix": "5200"
+    },
+    "C34": {
+      "statut": "dispo",
+      "prix": "5700"
+    },
+    "C35": {
+      "statut": "dispo",
+      "prix": "6900"
+    },
+    "C36": {
+      "statut": "dispo",
+      "prix": "6900"
+    },
+    "D37": {
+      "statut": "dispo",
+      "prix": "3700"
+    },
+    "D38": {
+      "statut": "dispo",
+      "prix": "3900"
+    },
+    "D39": {
+      "statut": "dispo",
+      "prix": "4800"
+    },
+    "D40": {
+      "statut": "dispo",
+      "prix": "4800"
+    },
+    "D41": {
+      "statut": "dispo",
+      "prix": "4900"
+    },
+    "D42": {
+      "statut": "dispo",
+      "prix": "4600"
+    },
+    "D43": {
+      "statut": "dispo",
+      "prix": "3700"
+    },
+    "D44": {
+      "statut": "dispo",
+      "prix": "4800"
+    },
+    "D45": {
+      "statut": "dispo",
+      "prix": "4100"
+    },
+    "D46": {
+      "statut": "dispo",
+      "prix": "3900"
+    },
+    "D47": {
+      "statut": "dispo",
+      "prix": "4000"
+    },
+    "D48": {
+      "statut": "dispo",
+      "prix": "4100"
+    }
+  }
+}

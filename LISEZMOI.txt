@@ -1,0 +1,90 @@
+METTRE LA VISITE 3D SUR GITHUB PAGES
+====================================
+
+Ce dossier contient tout le site :
+  index.html     la visite 3D (le nom doit rester exactement "index.html")
+  statuts.json   statut (disponible / réservé / vendu) et prix de chaque parcelle, texte des plaques
+  .nojekyll      fichier vide, facultatif (les mises à jour du site sont plus rapides)
+
+Pourquoi « 404 File not found » ?
+  GitHub Pages cherche un fichier "index.html" à la racine du dépôt. Un fichier nommé
+  "index.js" ou "Visite 3D - Lotissement MIKOBA GILBERT.html" ne s'ouvre pas tout seul.
+
+1) Envoyer les fichiers
+   Sur github.com, ouvrez votre dépôt › Add file › Upload files.
+   Glissez index.html, statuts.json et .nojekyll, puis « Commit changes ».
+   Les fichiers doivent être à la racine du dépôt, pas dans un sous-dossier.
+   Supprimez l'ancien fichier "index.js" s'il est encore là.
+
+2) Activer le site
+   Settings › Pages › Build and deployment :
+   Source = « Deploy from a branch », Branch = « main », dossier = « / (root) », puis Save.
+   Après 1 à 2 minutes, le site est à l'adresse :
+   https://VOTRE-COMPTE.github.io/NOM-DU-DEPOT/
+   (si le dépôt s'appelle VOTRE-COMPTE.github.io : https://VOTRE-COMPTE.github.io/)
+
+3) Espace admin (marquer une parcelle vendue)
+   Sur le site : ⚙ › « Ouvrir l'espace admin ». La première fois, choisissez un code.
+   Le code protège l'espace admin de cet appareil seulement.
+   Touchez une parcelle › Statut = Vendu (ou Réservé), prix si vous voulez.
+   La plaque passe à « VENDU » tout de suite sur cet appareil.
+
+4) Publier pour que tous les visiteurs le voient
+   a) Avec une clé GitHub (le plus simple ensuite) :
+      github.com › votre photo › Settings › Developer settings › Personal access tokens ›
+      Fine-grained tokens › Generate new token.
+        Repository access : Only select repositories › ce dépôt.
+        Permissions › Repository permissions › Contents : Read and write.
+      Copiez la clé, puis sur le site : ⚙ › « Réglage GitHub », collez-la, Enregistrer.
+      Ensuite, le bouton « Publier » (sur la fiche ou dans ⚙) envoie les statuts en un clic.
+      La clé reste sur cet appareil. Ne la donnez à personne.
+   b) Sans clé :
+      ⚙ › « Télécharger statuts.json », puis sur github.com : Add file › Upload files ›
+      glissez ce statuts.json (il remplace l'ancien) › Commit changes.
+   Les visiteurs voient le changement 1 à 2 minutes après.
+   Ce qui est publié : statut, prix, texte des plaques. Le client et la note restent privés.
+
+5) Envoyer la visite par WhatsApp (sans internet)
+   Sur le site, en admin : ⚙ › « Fichier hors ligne à jour (.html) ».
+   Le fichier obtenu contient les statuts du moment. Envoyez-le en « Document ».
+
+6) Mettre à jour la visite plus tard
+   Renvoyez seulement le nouvel index.html.
+   Ne renvoyez pas statuts.json : vous remettriez toutes les parcelles à « disponible ».
+
+------------------------------------------------------------
+NOUVEAUTÉS (décembre 2026)
+------------------------------------------------------------
+- Prix : chaque parcelle a un prix de départ de 1 200 $ à 18 000 $ selon
+  sa superficie (A2 = 1 200 $, A5 = 18 000 $). Ils sont dans statuts.json.
+  Pour en changer un : espace admin › toucher la parcelle › Prix › Publier.
+- Bouton vert « Réserver / acheter sur WhatsApp » dans chaque fiche :
+  il ouvre WhatsApp avec un message tout prêt (numéro de parcelle, bloc,
+  superficie, prix). Pour qu'il arrive sur VOTRE numéro :
+  espace admin › ⚙ › « Numéro WhatsApp des acheteurs » (ex. +243 97…),
+  puis Publier. Sans numéro, WhatsApp demande à qui envoyer le message.
+- Survol comme Google Maps : glisser = se déplacer, double-clic (ou
+  double-tape) = avancer vers ce point, molette ou deux doigts = zoom,
+  clic droit (ou deux doigts) = tourner. Boutons + − ⟲ ⟳ ⌂ à droite,
+  la boussole remet le nord en haut.
+- Le nom de l'axe est maintenant « AXE KAMANYOLA ».
+
+Après cette mise à jour : si vous n'avez encore rien publié depuis l'espace admin,
+envoyez index.html ET statuts.json. Sinon, envoyez seulement index.html : vos
+ventes sont gardées et les prix par défaut se remplissent tout seuls.
+
+------------------------------------------------------------
+LE VRAI QUARTIER DE KAMANYOLA
+------------------------------------------------------------
+Autour du lotissement, les maisons, les rues, la route nationale et les
+rivières sont celles de Kamanyola, d'après OpenStreetMap (la carte libre ;
+mention obligatoire : © contributeurs OpenStreetMap). La hauteur et les
+couleurs des maisons sont imaginées.
+
+Le plan n'a pas de flèche du nord et je ne connais pas l'emplacement exact
+du terrain : la visite le pose au bord est de la ville, le long d'un vrai
+chemin de terre (environ -2,7294 ; 29,0106). Les lettres N, S, E, O des
+plaques suivent maintenant ce vrai nord. Pour le mettre au bon endroit,
+envoyez une épingle Google Maps posée sur le terrain (et, si possible, de
+quel côté passe l'avenue Solidarité Giligiti).
+Envoyez index.html seulement (statuts.json ne change pas).
